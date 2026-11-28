@@ -83,8 +83,9 @@
             "Property": "fecha_receta"
           }
         },
-        "type": "Categorical"
+                "type": "Categorical"
       }
     ]
   }
-<
+}
+ 
