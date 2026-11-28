@@ -24,6 +24,9 @@ ref table resumen_ensayos_medicamentos
 ref table dim_paciente
 ref table 'Medidas DAX'
 ref table Dim_Fecha
+ref table LocalDateTable_f60dc7e1-7615-454e-a064-62ef38a0aafc
+ref table LocalDateTable_c5b83017-cf95-4701-ac96-6599643a9fb0
+ref table LocalDateTable_5d9e9663-c92e-4ccf-8b98-aa1a24d70c73
 
 ref cultureInfo es-ES
 
