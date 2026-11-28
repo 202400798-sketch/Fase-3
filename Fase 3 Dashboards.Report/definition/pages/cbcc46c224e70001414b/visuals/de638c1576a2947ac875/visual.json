@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "de638c1576a2947ac875",
   "position": {
-    "x": 848.27586206896558,
-    "y": 106.89655172413794,
-    "z": 3000,
-    "height": 114,
-    "width": 222,
+    "x": 570,
+    "y": 95,
+    "z": 4000,
+    "height": 90,
+    "width": 187.5,
     "tabOrder": 3000
   },
   "visual": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "Medidas DAX.Stock Promedio",
-              "nativeQueryRef": "Stock Promedio"
+              "nativeQueryRef": "Stock Promedio",
+              "format": "0.00"
             }
           ]
         }
@@ -50,6 +51,24 @@
         ],
         "isDefaultSort": true
       }
+    },
+    "objects": {
+      "smallMultiplesHeader": [
+        {
+          "properties": {
+            "displayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
     },
     "drillFilterOtherVisuals": true
   }

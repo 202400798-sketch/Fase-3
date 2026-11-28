@@ -46,8 +46,11 @@ table fact_prescripciones
 
 	
 
+<<<<<<< HEAD
+=======
 		changedProperty = IsHidden
 
+>>>>>>> origin/main
 		annotation UnderlyingDateTimeDataType = Date
 
 		annotation SummarizationSetBy = Automatic

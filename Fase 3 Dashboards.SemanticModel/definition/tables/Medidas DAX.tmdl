@@ -9,7 +9,7 @@ table 'Medidas DAX'
 
 	measure 'Stock Total' =
 			
-			SUM(medicamentos_multifuente[stock])
+			SUM(dim_medicamento[stock])
 		formatString: 0
 		lineageTag: 9a30cc9e-1519-4de6-b893-3321fc327b12
 
