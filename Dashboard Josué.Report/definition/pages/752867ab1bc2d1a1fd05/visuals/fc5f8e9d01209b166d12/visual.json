@@ -32,6 +32,24 @@
             }
           ]
         },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "medicamentos_recetados"
+                    }
+                  },
+                  "Property": "medicamento"
+                }
+              },
+              "queryRef": "medicamentos_recetados.medicamento",
+              "nativeQueryRef": "medicamento"
+            }
+          ]
+        },
         "Y": {
           "projections": [
             {
@@ -110,7 +128,21 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "3800242978968c2feae1",
+        "name": "2f7cd115d32631f5bd1c",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "medicamentos_recetados"
+              }
+            },
+            "Property": "medicamento"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "60d35b94611cd271ed3a",
         "field": {
           "Column": {
             "Expression": {
@@ -121,10 +153,10 @@
             "Property": "nombre"
           }
         },
-        "type": "TopN"
+        "type": "Categorical"
       },
       {
-        "name": "7203cc24ad92a03e2c2f",
+        "name": "bfead40b6342681712e0",
         "field": {
           "Measure": {
             "Expression": {
