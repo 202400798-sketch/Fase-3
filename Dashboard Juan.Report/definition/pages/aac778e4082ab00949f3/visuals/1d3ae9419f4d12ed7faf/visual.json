@@ -42,20 +42,6 @@
               },
               "queryRef": "resumen_diagnosticos_icd11.descripcion_cmi",
               "nativeQueryRef": "descripcion_cmi"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Medidas DAX"
-                    }
-                  },
-                  "Property": "Total Diagnósticos"
-                }
-              },
-              "queryRef": "Medidas DAX.Total Diagnósticos",
-              "nativeQueryRef": "Total Diagnósticos"
             }
           ]
         }
@@ -137,20 +123,6 @@
           }
         },
         "type": "Categorical"
-      },
-      {
-        "name": "c58f71b5bc7ced1902cb",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas DAX"
-              }
-            },
-            "Property": "Total Diagnósticos"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

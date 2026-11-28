@@ -33,36 +33,7 @@
           ]
         },
         "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Medidas DAX"
-                    }
-                  },
-                  "Property": "Promedio PM10"
-                }
-              },
-              "queryRef": "Medidas DAX.Promedio PM10",
-              "nativeQueryRef": "Promedio PM10"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Medidas DAX"
-                    }
-                  },
-                  "Property": "Promedio PM2.5"
-                }
-              },
-              "queryRef": "Medidas DAX.Promedio PM2.5",
-              "nativeQueryRef": "Promedio PM2.5"
-            }
-          ]
+          "projections": []
         }
       },
       "sortDefinition": {
@@ -144,34 +115,6 @@
           }
         },
         "type": "Categorical"
-      },
-      {
-        "name": "0ea66547384417a3d1b5",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas DAX"
-              }
-            },
-            "Property": "Promedio PM10"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "9a31af8510d2c7f552a2",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas DAX"
-              }
-            },
-            "Property": "Promedio PM2.5"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

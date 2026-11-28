@@ -33,22 +33,7 @@
           ]
         },
         "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Medidas DAX"
-                    }
-                  },
-                  "Property": "Promedio AQI"
-                }
-              },
-              "queryRef": "Medidas DAX.Promedio AQI",
-              "nativeQueryRef": "Promedio AQI"
-            }
-          ]
+          "projections": []
         }
       },
       "sortDefinition": {
@@ -130,20 +115,6 @@
           }
         },
         "type": "Categorical"
-      },
-      {
-        "name": "3f1f72f72c86040cd741",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas DAX"
-              }
-            },
-            "Property": "Promedio AQI"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

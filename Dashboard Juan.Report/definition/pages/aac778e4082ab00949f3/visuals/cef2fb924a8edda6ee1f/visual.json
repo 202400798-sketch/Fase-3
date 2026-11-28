@@ -33,40 +33,10 @@
           ]
         },
         "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Medidas DAX"
-                    }
-                  },
-                  "Property": "Total Diagnósticos"
-                }
-              },
-              "queryRef": "Medidas DAX.Total Diagnósticos",
-              "nativeQueryRef": "Total Diagnósticos"
-            }
-          ]
+          "projections": []
         }
       },
       "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "Medidas DAX"
-                  }
-                },
-                "Property": "Total Diagnósticos"
-              }
-            },
-            "direction": "Descending"
-          }
-        ],
         "isDefaultSort": true
       }
     },
@@ -144,20 +114,6 @@
           }
         },
         "type": "Categorical"
-      },
-      {
-        "name": "db146d0de1ff98abbfd3",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas DAX"
-              }
-            },
-            "Property": "Total Diagnósticos"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }
