@@ -104,7 +104,7 @@ table 'Medidas DAX'
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	measure 'Total reingresos' = ```
+	measure 'Promedio dias entre ingresos' = ```
 			AVERAGE(reingresos_30_dias[dias_entre_ingresos]
 			)
 			
