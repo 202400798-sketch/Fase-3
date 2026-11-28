@@ -61,11 +61,11 @@
                       "Entity": "Medidas DAX"
                     }
                   },
-                  "Property": "Total reingresos"
+                  "Property": "Promedio dias entre ingresos"
                 }
               },
-              "queryRef": "Medidas DAX.Total reingresos",
-              "nativeQueryRef": "Total reingresos"
+              "queryRef": "Medidas DAX.Promedio dias entre ingresos",
+              "nativeQueryRef": "Promedio dias entre ingresos"
             }
           ]
         }
@@ -244,7 +244,7 @@
                                 "Source": "m"
                               }
                             },
-                            "Property": "Total reingresos"
+                            "Property": "Promedio dias entre ingresos"
                           }
                         }
                       }
@@ -297,7 +297,7 @@
                 "Entity": "Medidas DAX"
               }
             },
-            "Property": "Total reingresos"
+            "Property": "Promedio dias entre ingresos"
           }
         },
         "type": "Advanced"
