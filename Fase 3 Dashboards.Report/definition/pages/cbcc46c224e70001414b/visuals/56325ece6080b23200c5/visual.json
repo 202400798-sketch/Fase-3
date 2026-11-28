@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "56325ece6080b23200c5",
   "position": {
-    "x": 41.379310344827587,
-    "y": 248.27586206896552,
-    "z": 6000,
-    "height": 375.86206896551727,
-    "width": 720.68965517241384,
+    "x": 42,
+    "y": 642,
+    "z": 7000,
+    "height": 416,
+    "width": 928,
     "tabOrder": 6000
   },
   "visual": {
@@ -91,7 +91,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Top 100 medicamentos con menor inventario'"
+                  "Value": "'Top 10 medicamentos con menor inventario'"
                 }
               }
             }
@@ -165,7 +165,7 @@
                         }
                       }
                     ],
-                    "Top": 10
+                    "Top": 5
                   }
                 }
               },
