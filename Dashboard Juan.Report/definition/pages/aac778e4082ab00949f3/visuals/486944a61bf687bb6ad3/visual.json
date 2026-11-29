@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "486944a61bf687bb6ad3",
   "position": {
-    "x": 61.079691516709516,
-    "y": 272.08226221079696,
+    "x": 40,
+    "y": 247.5,
     "z": 3000,
-    "height": 405.34704370179952,
-    "width": 921.74807197943449,
-    "tabOrder": 2
+    "height": 402.5,
+    "width": 920,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "lineChart",
@@ -132,7 +132,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "92eeb16c5c2c141f2ffa",
+        "name": "f332b974df19266ec333",
         "field": {
           "Column": {
             "Expression": {
@@ -146,7 +146,7 @@
         "type": "Categorical"
       },
       {
-        "name": "0ea66547384417a3d1b5",
+        "name": "62ffc9dfe817fa477077",
         "field": {
           "Measure": {
             "Expression": {
@@ -160,7 +160,7 @@
         "type": "Advanced"
       },
       {
-        "name": "9a31af8510d2c7f552a2",
+        "name": "0976b8247ffaa0141537",
         "field": {
           "Measure": {
             "Expression": {

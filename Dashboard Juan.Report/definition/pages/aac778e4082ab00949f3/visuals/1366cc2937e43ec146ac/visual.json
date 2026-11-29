@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
-  "name": "cef2fb924a8edda6ee1f",
+  "name": "1366cc2937e43ec146ac",
   "position": {
-    "x": 1035.5784061696659,
-    "y": 677.42930591259642,
-    "z": 5000,
-    "height": 374.80719794344475,
-    "width": 866.22107969151671,
-    "tabOrder": 4
+    "x": 980,
+    "y": 665,
+    "z": 10000,
+    "height": 400,
+    "width": 915,
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "resumen_diagnosticos_icd11"
+                      "Entity": "medicamentos_recetados"
                     }
                   },
-                  "Property": "codigo_icd11"
+                  "Property": "medicamento"
                 }
               },
-              "queryRef": "resumen_diagnosticos_icd11.codigo_icd11",
-              "nativeQueryRef": "codigo_icd11",
+              "queryRef": "medicamentos_recetados.medicamento",
+              "nativeQueryRef": "medicamento",
               "active": true
             }
           ]
@@ -36,17 +36,22 @@
           "projections": [
             {
               "field": {
-                "Measure": {
+                "Aggregation": {
                   "Expression": {
-                    "SourceRef": {
-                      "Entity": "Medidas DAX"
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "medicamentos_recetados"
+                        }
+                      },
+                      "Property": "cantidad"
                     }
                   },
-                  "Property": "Total Diagnósticos"
+                  "Function": 0
                 }
               },
-              "queryRef": "Medidas DAX.Total Diagnósticos",
-              "nativeQueryRef": "Total Diagnósticos"
+              "queryRef": "Sum(medicamentos_recetados.cantidad)",
+              "nativeQueryRef": "Suma de cantidad"
             }
           ]
         }
@@ -55,13 +60,18 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Aggregation": {
                 "Expression": {
-                  "SourceRef": {
-                    "Entity": "Medidas DAX"
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "medicamentos_recetados"
+                      }
+                    },
+                    "Property": "cantidad"
                   }
                 },
-                "Property": "Total Diagnósticos"
+                "Function": 0
               }
             },
             "direction": "Descending"
@@ -92,7 +102,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Distribución de diagnósticos por código ICD-11.'"
+                  "Value": "'Unidades recetadas por medicamento'"
                 }
               }
             },
@@ -100,13 +110,6 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
-                }
-              }
-            },
-            "alignment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'left'"
                 }
               }
             }
@@ -132,29 +135,34 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "fcffcb171152d73b1554",
+        "name": "18f3d427c771ce32ac37",
         "field": {
           "Column": {
             "Expression": {
               "SourceRef": {
-                "Entity": "resumen_diagnosticos_icd11"
+                "Entity": "medicamentos_recetados"
               }
             },
-            "Property": "codigo_icd11"
+            "Property": "medicamento"
           }
         },
         "type": "Categorical"
       },
       {
-        "name": "db146d0de1ff98abbfd3",
+        "name": "6ba7297407e989a8b5b6",
         "field": {
-          "Measure": {
+          "Aggregation": {
             "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas DAX"
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "medicamentos_recetados"
+                  }
+                },
+                "Property": "cantidad"
               }
             },
-            "Property": "Total Diagnósticos"
+            "Function": 0
           }
         },
         "type": "Advanced"

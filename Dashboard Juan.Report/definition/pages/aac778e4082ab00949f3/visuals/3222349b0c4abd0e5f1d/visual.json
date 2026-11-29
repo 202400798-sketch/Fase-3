@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "3222349b0c4abd0e5f1d",
+  "position": {
+    "x": 1642.5,
+    "y": 570,
+    "z": 11000,
+    "height": 67.5,
+    "width": 182.5,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "resumen_diagnosticos_icd11"
+                    }
+                  },
+                  "Property": "descripcion_cmi"
+                }
+              },
+              "queryRef": "resumen_diagnosticos_icd11.descripcion_cmi",
+              "nativeQueryRef": "descripcion_cmi",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "1373da00178c69e89c6d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "resumen_diagnosticos_icd11"
+              }
+            },
+            "Property": "descripcion_cmi"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}
