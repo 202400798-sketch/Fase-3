@@ -36,17 +36,22 @@
           "projections": [
             {
               "field": {
-                "Measure": {
+                "Aggregation": {
                   "Expression": {
-                    "SourceRef": {
-                      "Entity": "Medidas DAX"
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "medicamentos_recetados"
+                        }
+                      },
+                      "Property": "cantidad"
                     }
                   },
-                  "Property": "Total Medicamentos Recetados"
+                  "Function": 0
                 }
               },
-              "queryRef": "Medidas DAX.Total Medicamentos Recetados",
-              "nativeQueryRef": "Total Medicamentos Recetados"
+              "queryRef": "Sum(medicamentos_recetados.cantidad)",
+              "nativeQueryRef": "Suma de cantidad"
             }
           ]
         }
@@ -55,13 +60,18 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Aggregation": {
                 "Expression": {
-                  "SourceRef": {
-                    "Entity": "Medidas DAX"
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "medicamentos_recetados"
+                      }
+                    },
+                    "Property": "cantidad"
                   }
                 },
-                "Property": "Total Medicamentos Recetados"
+                "Function": 0
               }
             },
             "direction": "Descending"
@@ -77,7 +87,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Participación de medicamentos recetados.'"
+                  "Value": "'Distribución de medicamentos recetados.'"
                 }
               }
             },
@@ -124,15 +134,20 @@
         "type": "TopN"
       },
       {
-        "name": "7203cc24ad92a03e2c2f",
+        "name": "62cf8e9ba5451ff890f9",
         "field": {
-          "Measure": {
+          "Aggregation": {
             "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas DAX"
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "medicamentos_recetados"
+                  }
+                },
+                "Property": "cantidad"
               }
             },
-            "Property": "Total Medicamentos Recetados"
+            "Function": 0
           }
         },
         "type": "Advanced"

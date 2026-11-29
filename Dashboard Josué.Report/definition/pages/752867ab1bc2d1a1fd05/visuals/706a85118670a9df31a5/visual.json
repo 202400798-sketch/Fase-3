@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "706a85118670a9df31a5",
   "position": {
-    "x": 1002.2622107969153,
-    "y": 230.43701799485862,
+    "x": 1000,
+    "y": 230,
     "z": 3,
     "height": 369.254498714653,
     "width": 877.32647814910035,
@@ -23,11 +23,11 @@
                       "Entity": "fact_prescripciones"
                     }
                   },
-                  "Property": "fecha_receta"
+                  "Property": "dosis"
                 }
               },
-              "queryRef": "fact_prescripciones.fecha_receta",
-              "nativeQueryRef": "fecha_receta",
+              "queryRef": "fact_prescripciones.dosis",
+              "nativeQueryRef": "dosis",
               "active": true
             }
           ]
@@ -36,17 +36,22 @@
           "projections": [
             {
               "field": {
-                "Measure": {
+                "Aggregation": {
                   "Expression": {
-                    "SourceRef": {
-                      "Entity": "Medidas DAX"
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fact_prescripciones"
+                        }
+                      },
+                      "Property": "cantidad"
                     }
                   },
-                  "Property": "Total_Prescripciones"
+                  "Function": 0
                 }
               },
-              "queryRef": "Medidas DAX.Total_Prescripciones",
-              "nativeQueryRef": "Total_Prescripciones"
+              "queryRef": "Sum(fact_prescripciones.cantidad)",
+              "nativeQueryRef": "Suma de cantidad"
             }
           ]
         }
@@ -55,16 +60,21 @@
         "sort": [
           {
             "field": {
-              "Column": {
+              "Aggregation": {
                 "Expression": {
-                  "SourceRef": {
-                    "Entity": "fact_prescripciones"
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "fact_prescripciones"
+                      }
+                    },
+                    "Property": "cantidad"
                   }
                 },
-                "Property": "fecha_receta"
+                "Function": 0
               }
             },
-            "direction": "Ascending"
+            "direction": "Descending"
           }
         ],
         "isDefaultSort": true
@@ -92,7 +102,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Evolución de las prescripciones médicas.'"
+                  "Value": "'Distribución por dosis'"
                 }
               }
             },
@@ -125,7 +135,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "e31eb882a3cad90aa9b3",
+        "name": "191dce2d7f27433588a0",
         "field": {
           "Column": {
             "Expression": {
@@ -133,21 +143,26 @@
                 "Entity": "fact_prescripciones"
               }
             },
-            "Property": "fecha_receta"
+            "Property": "dosis"
           }
         },
         "type": "Categorical"
       },
       {
-        "name": "e1c32fe85aeef2a192bc",
+        "name": "46999bc5280c386bbbf8",
         "field": {
-          "Measure": {
+          "Aggregation": {
             "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas DAX"
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_prescripciones"
+                  }
+                },
+                "Property": "cantidad"
               }
             },
-            "Property": "Total_Prescripciones"
+            "Function": 0
           }
         },
         "type": "Advanced"

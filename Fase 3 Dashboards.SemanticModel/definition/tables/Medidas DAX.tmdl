@@ -80,18 +80,17 @@ table 'Medidas DAX'
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	measure Total_Prescripciones =
+	measure 'Total Prescripciones' =
 			
-			COUNTROWS(fact_prescripciones)
+			DISTINCTCOUNT(fact_prescripciones[id_receta])
 		formatString: 0
 		lineageTag: 4a4d4d3a-2bc1-4d7e-9410-dda2897fd40a
 
 	measure 'Medicamentos Distintos' =
 			
-			DISTINCTCOUNT(dim_medicamento[id_medicamento])
+			DISTINCTCOUNT(dim_medicamento[nombre])
 		formatString: 0
 		lineageTag: 4d19c993-af2a-4ced-9ae6-51f4bff3427d
-
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
