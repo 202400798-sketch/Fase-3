@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_medicamento"
+                      "Entity": "fact_prescripciones"
                     }
                   },
-                  "Property": "nombre"
+                  "Property": "cantidad"
                 }
               },
-              "queryRef": "dim_medicamento.nombre",
-              "nativeQueryRef": "nombre",
+              "queryRef": "fact_prescripciones.cantidad",
+              "nativeQueryRef": "cantidad",
               "active": true
             }
           ]
@@ -36,17 +36,22 @@
           "projections": [
             {
               "field": {
-                "Measure": {
+                "Aggregation": {
                   "Expression": {
-                    "SourceRef": {
-                      "Entity": "Medidas DAX"
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fact_prescripciones"
+                        }
+                      },
+                      "Property": "id_medico"
                     }
                   },
-                  "Property": "Total Medicamentos Recetados"
+                  "Function": 0
                 }
               },
-              "queryRef": "Medidas DAX.Total Medicamentos Recetados",
-              "nativeQueryRef": "Total Medicamentos Recetados"
+              "queryRef": "Sum(fact_prescripciones.id_medico)",
+              "nativeQueryRef": "Suma de id_medico"
             }
           ]
         }
@@ -55,13 +60,18 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Aggregation": {
                 "Expression": {
-                  "SourceRef": {
-                    "Entity": "Medidas DAX"
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "fact_prescripciones"
+                      }
+                    },
+                    "Property": "id_medico"
                   }
                 },
-                "Property": "Total Medicamentos Recetados"
+                "Function": 0
               }
             },
             "direction": "Descending"
@@ -92,7 +102,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Top 6 medicamentos más recetados.'"
+                  "Value": "'Prescripciones por médico'"
                 }
               }
             },
@@ -125,15 +135,15 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "909512d520049f315589",
+        "name": "f22913b3ee8d46b5d5c0",
         "field": {
           "Column": {
             "Expression": {
               "SourceRef": {
-                "Entity": "dim_medicamento"
+                "Entity": "fact_prescripciones"
               }
             },
-            "Property": "nombre"
+            "Property": "cantidad"
           }
         },
         "type": "TopN",
@@ -148,13 +158,8 @@
                     "Version": 2,
                     "From": [
                       {
-                        "Name": "d",
-                        "Entity": "dim_medicamento",
-                        "Type": 0
-                      },
-                      {
-                        "Name": "m",
-                        "Entity": "Medidas DAX",
+                        "Name": "f",
+                        "Entity": "fact_prescripciones",
                         "Type": 0
                       }
                     ],
@@ -163,10 +168,10 @@
                         "Column": {
                           "Expression": {
                             "SourceRef": {
-                              "Source": "d"
+                              "Source": "f"
                             }
                           },
-                          "Property": "nombre"
+                          "Property": "cantidad"
                         },
                         "Name": "field"
                       }
@@ -175,26 +180,31 @@
                       {
                         "Direction": 2,
                         "Expression": {
-                          "Measure": {
+                          "Aggregation": {
                             "Expression": {
-                              "SourceRef": {
-                                "Source": "m"
+                              "Column": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Source": "f"
+                                  }
+                                },
+                                "Property": "cantidad"
                               }
                             },
-                            "Property": "Total Medicamentos Recetados"
+                            "Function": 0
                           }
                         }
                       }
                     ],
-                    "Top": 6
+                    "Top": 10
                   }
                 }
               },
               "Type": 2
             },
             {
-              "Name": "d",
-              "Entity": "dim_medicamento",
+              "Name": "f",
+              "Entity": "fact_prescripciones",
               "Type": 0
             }
           ],
@@ -207,10 +217,10 @@
                       "Column": {
                         "Expression": {
                           "SourceRef": {
-                            "Source": "d"
+                            "Source": "f"
                           }
                         },
-                        "Property": "nombre"
+                        "Property": "cantidad"
                       }
                     }
                   ],
@@ -226,15 +236,20 @@
         }
       },
       {
-        "name": "bf7477d0e7dc9808753f",
+        "name": "cd68c6f0819e07a031d3",
         "field": {
-          "Measure": {
+          "Aggregation": {
             "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas DAX"
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_prescripciones"
+                  }
+                },
+                "Property": "id_medico"
               }
             },
-            "Property": "Total Medicamentos Recetados"
+            "Function": 0
           }
         },
         "type": "Advanced"
