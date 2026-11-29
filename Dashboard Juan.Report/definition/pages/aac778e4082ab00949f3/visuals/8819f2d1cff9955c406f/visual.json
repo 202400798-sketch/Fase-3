@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "8819f2d1cff9955c406f",
   "position": {
-    "x": 1718.5604113110542,
-    "y": 422.00514138817482,
+    "x": 1642.5,
+    "y": 355,
     "z": 7000,
     "height": 74.961439588688947,
     "width": 183.23907455012855,
-    "tabOrder": 6
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "slicer",
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "calidad_aire"
+                      "Entity": "medicamentos_recetados"
                     }
                   },
-                  "Property": "municipio"
+                  "Property": "medicamento"
                 }
               },
-              "queryRef": "calidad_aire.municipio",
-              "nativeQueryRef": "municipio",
+              "queryRef": "medicamentos_recetados.medicamento",
+              "nativeQueryRef": "medicamento",
               "active": true
             }
           ]
@@ -47,6 +47,11 @@
             }
           }
         }
+      ],
+      "general": [
+        {
+          "properties": {}
+        }
       ]
     },
     "drillFilterOtherVisuals": true
@@ -54,15 +59,15 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "071f65b967df974d9b51",
+        "name": "2105c693c66115e12a23",
         "field": {
           "Column": {
             "Expression": {
               "SourceRef": {
-                "Entity": "calidad_aire"
+                "Entity": "medicamentos_recetados"
               }
             },
-            "Property": "municipio"
+            "Property": "medicamento"
           }
         },
         "type": "Categorical"
