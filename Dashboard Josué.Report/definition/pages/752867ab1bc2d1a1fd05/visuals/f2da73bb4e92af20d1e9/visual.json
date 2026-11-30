@@ -23,39 +23,11 @@
                       "Entity": "Medidas DAX"
                     }
                   },
-                  "Property": "Total Medicamentos Recetados"
-                }
-              },
-              "queryRef": "Medidas DAX.Total Medicamentos Recetados",
-              "nativeQueryRef": "Total Medicamentos Recetados"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Medidas DAX"
-                    }
-                  },
                   "Property": "Total_Prescripciones"
                 }
               },
               "queryRef": "Medidas DAX.Total_Prescripciones",
               "nativeQueryRef": "Total_Prescripciones"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Medidas DAX"
-                    }
-                  },
-                  "Property": "Promedio Medicamentos por Prescripción"
-                }
-              },
-              "queryRef": "Medidas DAX.Promedio Medicamentos por Prescripción",
-              "nativeQueryRef": "Promedio Medicamentos por Prescripción"
             },
             {
               "field": {
@@ -80,20 +52,6 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "00c3986725e81dfe517b",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas DAX"
-              }
-            },
-            "Property": "Total Medicamentos Recetados"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
         "name": "faeedac1e73ab86ee35e",
         "field": {
           "Measure": {
@@ -103,20 +61,6 @@
               }
             },
             "Property": "Total_Prescripciones"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "376496392878a1a5be08",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Medidas DAX"
-              }
-            },
-            "Property": "Promedio Medicamentos por Prescripción"
           }
         },
         "type": "Advanced"
