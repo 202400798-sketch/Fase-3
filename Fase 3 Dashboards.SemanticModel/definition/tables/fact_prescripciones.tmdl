@@ -44,8 +44,6 @@ table fact_prescripciones
 		summarizeBy: none
 		sourceColumn: fecha_receta
 
-	
-
 		changedProperty = IsHidden
 
 		annotation UnderlyingDateTimeDataType = Date

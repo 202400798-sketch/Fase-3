@@ -8,8 +8,6 @@ table calidad_aire
 		summarizeBy: none
 		sourceColumn: fecha_hora
 
-		
-
 		changedProperty = IsHidden
 
 		annotation SummarizationSetBy = Automatic

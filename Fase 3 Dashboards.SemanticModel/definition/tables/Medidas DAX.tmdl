@@ -92,7 +92,6 @@ table 'Medidas DAX'
 		formatString: 0
 		lineageTag: 4d19c993-af2a-4ced-9ae6-51f4bff3427d
 
-
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
 	measure 'Promedio de dia entre reingresos' = ```
@@ -145,6 +144,11 @@ table 'Medidas DAX'
 		lineageTag: 9da72c37-f68c-41a4-8d7d-a4cb81f45fcb
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Medida
+		lineageTag: 0c9e88b2-8a05-4cf7-be2d-7a79e027445c
+
+		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
 
 	column Column
 		formatString: 0
